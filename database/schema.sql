@@ -1,0 +1,1 @@
+CREATE TABLE crypto_data.prices\n(\n    `symbol` String,\n    `price` Float64,\n    `timestamp` DateTime DEFAULT now()\n)\nENGINE = MergeTree\nORDER BY (symbol, timestamp)\nSETTINGS index_granularity = 8192

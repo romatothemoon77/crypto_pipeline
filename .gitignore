@@ -1,0 +1,19 @@
+# Data
+*.csv
+*.parquet
+data/
+logs/
+
+# Configs
+config/.env
+secrets/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+
+# Docker
+*.tar
+*.img
