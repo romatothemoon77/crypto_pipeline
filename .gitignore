@@ -1,19 +1,39 @@
-# Data
-*.csv
-*.parquet
-data/
-logs/
 
-# Configs
-config/.env
-secrets/
+
+# Kafka
+kafka_2.13-3.6.2/
+kafka*.tgz
+kafka*/**/*
+.kafka/
+kafka-logs/
+__kafka_*/
+
+# Kafka logs and data
+logs/kafka-*
+logs/zookeeper-*
+/tmp/kafka-*
+/tmp/zookeeper-*
 
 # Python
 __pycache__/
 *.pyc
 *.pyo
+*.pyd
+.Python
+env/
 venv/
+.venv/
 
-# Docker
-*.tar
-*.img
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
