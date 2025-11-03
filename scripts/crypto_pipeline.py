@@ -4,18 +4,21 @@ import boto3
 import requests
 from datetime import datetime, timezone
 from clickhouse_driver import Client
+import sys, os
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from config import Config
 
 print("🚀 Starting Crypto Pipeline...")
 
 class CryptoDataPipeline:
     def __init__(self):
-        # S3 клиент для Selectel - используем хардкод для теста
+        # S3 клиент для Selectel
         self.s3 = boto3.client(
             's3',
-            endpoint_url="https://s3.ru-7.storage.selcloud.ru",
-            region_name="ru-7",
-            aws_access_key_id="c06e91e660df465997b00d3cdea983e8",
-            aws_secret_access_key="73e90a3779b04e9796deb0a19b5fff82"
+            endpoint_url=Config.S3_ENDPOINT,
+            region_name=Config.S3_REGION,
+            aws_access_key_id=Config.S3_ACCESS_KEY,
+            aws_secret_access_key=Config.S3_SECRET_KEY
         )
         self.bucket = "crypto-data-yourname"
         
