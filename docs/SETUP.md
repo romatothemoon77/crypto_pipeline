@@ -6,14 +6,14 @@
 - **Python 3.9+**
 - **Docker & Docker Compose**
 - **Selectel S3** (создан бакет и доступ через Access/Secret ключи)
-- **ClickHouse** (локально или в облаке)
+- **ClickHouse** (TimeWeb)
 - **Kafka** (запускается через скрипт `start_kafka.sh`)
 
 ---
 
 ## Quick Start
 
-### Клонируй репозиторий
+### Клонирирование репозитория
 ```bash
 git clone https://github.com/romatothemoon77/crypto_pipeline.git
 cd crypto_pipeline
@@ -21,7 +21,7 @@ cd crypto_pipeline
 
 ---
 
-### Настрой окружение
+### Настройка окружения
 
 Создай `.env` на основе примера:
 
@@ -29,7 +29,7 @@ cd crypto_pipeline
 cp .env.example .env
 ```
 
-Заполни данные доступа:
+ Данные доступа:
 
 ```bash
 # Selectel S3
@@ -53,7 +53,7 @@ KAFKA_GROUP_ID=crypto-consumer-group
 
 ---
 
-### Установи зависимости Python
+### Установка зависимостей Python
 
 ```bash
 python -m venv venv
@@ -63,7 +63,7 @@ pip install -r requirements.txt
 
 ---
 
-### Запусти инфраструктуру
+### Запуск инфраструктуры
 
 Kafka, Zookeeper и ClickHouse можно поднять автоматически:
 
