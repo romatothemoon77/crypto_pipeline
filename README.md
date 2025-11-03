@@ -1,4 +1,4 @@
-# 🚀 Real-time Crypto Data Pipeline
+# Real-time Crypto Data Pipeline
 
 End-to-end real-time pipeline for collecting cryptocurrency market data from multiple exchanges (Bybit, Binance, Coinbase, Kraken) and storing it in ClickHouse with optional backup to Selectel S3.
 
