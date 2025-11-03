@@ -2,7 +2,7 @@
 
 End-to-end real-time pipeline for collecting cryptocurrency market data from multiple exchanges (Bybit, Binance, Coinbase, Kraken) and storing it in ClickHouse with optional backup to Selectel S3.
 
-## 🧠 Overview
+## Overview
 
 This project is a modular **real-time crypto data pipeline** built on top of:
 - **Producers** — fetch market data from exchanges and push to **Kafka**
@@ -12,7 +12,7 @@ This project is a modular **real-time crypto data pipeline** built on top of:
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 | Component | Technology |
 |------------|-------------|
@@ -26,5 +26,5 @@ This project is a modular **real-time crypto data pipeline** built on top of:
 
 ---
 
-## 🧩 Architecture
+
 
