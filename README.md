@@ -1,20 +1,30 @@
-#🚀 Real-time Crypto Data Pipeline
+# 🚀 Real-time Crypto Data Pipeline
 
-## 📊 Overview
-End-to-end data pipeline collecting real-time cryptocurrency prices from Binance API, storing in ClickHouse, and visualizing in Grafana.
+End-to-end real-time pipeline for collecting cryptocurrency market data from multiple exchanges (Bybit, Binance, Coinbase, Kraken) and storing it in ClickHouse with optional backup to Selectel S3.
+
+## 🧠 Overview
+
+This project is a modular **real-time crypto data pipeline** built on top of:
+- **Producers** — fetch market data from exchanges and push to **Kafka**
+- **Consumers** — consume Kafka messages and write into **ClickHouse**
+- **S3 Backup** — store data snapshots to **Selectel S3**
+- **Config Management** — environment variables handled securely via `.env`
+
+---
 
 ## 🛠 Tech Stack
-- **Data Collection**: Python, Requests, Schedule
-- **Storage**: ClickHouse, Selectel S3
-- **Orchestration**: Docker, Docker Compose  
-- **Visualization**: Grafana
-- **Infrastructure**: TimeWeb Cloud
 
-## 🏗 Architecture
-[Binance API] → [Python ETL] → [Selectel S3] + [ClickHouse] → [Grafana]
-## 🚀 Quick Start
-```bash
-docker-compose up -d
-pip install -r requirements.txt
-python scripts/crypto_pipeline.py## 🚀 Quick Start
+| Component | Technology |
+|------------|-------------|
+| Data Sources | Bybit, Binance, Coinbase, Kraken APIs |
+| Message Broker | **Apache Kafka** |
+| Data Processing | **Python 3.12**, `kafka-python`, `clickhouse-driver` |
+| Storage | **ClickHouse** |
+| Cloud Backup | **Selectel S3** |
+| Configuration | **dotenv (.env)** |
+| Infrastructure | Local / Cloud VM (e.g., TimeWeb Cloud) |
+
+---
+
+## 🧩 Architecture
 
